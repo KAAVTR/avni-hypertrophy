@@ -390,6 +390,7 @@ button.day-col { min-height: 88px; }
   margin-bottom: 8px;
   color: inherit;
 }
+a.option { display: block; }
 .option strong { display: block; margin-bottom: 4px; }
 .option .new {
   display: inline-block;
